@@ -1,0 +1,154 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Project scaffold": [
+      {
+        "executionId": "86676645-5087-43be-8785-a399a965c3d2",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796164924683
+      },
+      {
+        "executionId": "acdab534-8a2b-4f2a-b324-f59c1fbcccef",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796165074610
+      }
+    ],
+    "2. Scenario data": [
+      {
+        "executionId": "acdab534-8a2b-4f2a-b324-f59c1fbcccef",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796165076874
+      },
+      {
+        "executionId": "44492674-d0bf-4b2a-9823-ee69d6a89d37",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796166467813
+      }
+    ],
+    "3. HTML structure — all screens": [
+      {
+        "executionId": "44492674-d0bf-4b2a-9823-ee69d6a89d37",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796166469919
+      },
+      {
+        "executionId": "98418219-abfe-4b9e-9a8e-d7238b16e058",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796166684808
+      }
+    ],
+    "4. Halloween CSS theme": [
+      {
+        "executionId": "98418219-abfe-4b9e-9a8e-d7238b16e058",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796166689200
+      },
+      {
+        "executionId": "64661f92-3f4b-40ee-8102-979ec0a92057",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796166855822
+      }
+    ],
+    "5. Responsive layout": [
+      {
+        "executionId": "64661f92-3f4b-40ee-8102-979ec0a92057",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796166858040
+      },
+      {
+        "executionId": "dc156cfb-bd5e-4d03-af20-acb6d47540b1",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796167160737
+      }
+    ],
+    "6. Core game logic": [
+      {
+        "executionId": "dc156cfb-bd5e-4d03-af20-acb6d47540b1",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796167163115
+      },
+      {
+        "executionId": "7535ac31-27b4-4fa1-88a3-64e38b4a649f",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796167479339
+      }
+    ],
+    "7. DOM rendering and screen switching": [
+      {
+        "executionId": "7535ac31-27b4-4fa1-88a3-64e38b4a649f",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796167481912
+      },
+      {
+        "executionId": "782bb479-6a58-4b98-92e0-08c3daf2dc35",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796167698282
+      }
+    ],
+    "8. Feedback system and answer flow": [
+      {
+        "executionId": "782bb479-6a58-4b98-92e0-08c3daf2dc35",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796167700823
+      },
+      {
+        "executionId": "2d38bbdb-cb84-4233-bddb-dc8d9c73cb11",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796168013088
+      }
+    ],
+    "9. Results screen, high score, and restart": [
+      {
+        "executionId": "2d38bbdb-cb84-4233-bddb-dc8d9c73cb11",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796168015562
+      },
+      {
+        "executionId": "ad162db4-6989-4f8f-9580-37488b639dd8",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796168360002
+      }
+    ],
+    "10. README documentation": [
+      {
+        "executionId": "ad162db4-6989-4f8f-9580-37488b639dd8",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796168362145
+      },
+      {
+        "executionId": "19bb2f89-a95c-48b2-a378-445b2e033239",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796169211740
+      }
+    ],
+    "11. Checkpoint — full manual smoke test": [
+      {
+        "executionId": "0e679e8c-f024-4aac-927e-9b8e76cbdf15",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796168974518
+      }
+    ],
+    "14. Visual polish — Halloween animations": [
+      {
+        "executionId": "19bb2f89-a95c-48b2-a378-445b2e033239",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796169212091
+      },
+      {
+        "executionId": "19bb2f89-a95c-48b2-a378-445b2e033239",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796169329245
+      },
+      {
+        "executionId": "69ffce80-26ac-43b8-83d2-06f74b90d2cd",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796169529203
+      },
+      {
+        "executionId": "69ffce80-26ac-43b8-83d2-06f74b90d2cd",
+        "chatSessionId": "sess_a4170b32-5614-4854-91f5-8a31fe410b67",
+        "timestamp": 1796169562074
+      }
+    ]
+  }
+}
