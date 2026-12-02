@@ -1,0 +1,71 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Phish or Treat -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Phish or Treat</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+
+    <!-- Screen 1: Start screen -->
+    <section id="start-screen">
+      <header>
+        <h1>🎃 Phish or Treat</h1>
+      </header>
+      <div class="ghost-decoration" aria-hidden="true">👻</div>
+      <p class="tagline">Can you tell a trick from a treat? Test your phishing detection skills!</p>
+      <div class="high-score-display">
+        <p>Best Score: <span id="high-score-value">0</span></p>
+      </div>
+      <button id="start-btn" type="button">Start Game</button>
+    </section>
+
+    <!-- Screen 2: Game screen (scenario + feedback) -->
+    <section id="game-screen" hidden>
+      <div class="hud">
+        <span id="round-counter">Round 1 of 12</span>
+        <span id="score-display">Score: 0</span>
+      </div>
+
+      <article class="scenario-card">
+        <div class="scenario-meta">
+          <p><span class="label">From:</span> <span id="scenario-sender"></span></p>
+          <p><span class="label">Subject:</span> <span id="scenario-subject"></span></p>
+        </div>
+
+        <div class="scenario-body">
+          <p id="scenario-body-text"></p>
+        </div>
+
+        <div class="answer-buttons">
+          <button id="trick-btn" type="button" data-answer="phishing">🦇 Trick (Phishing)</button>
+          <button id="treat-btn" type="button" data-answer="legitimate">🍬 Treat (Legitimate)</button>
+        </div>
+
+        <div id="feedback-panel" hidden>
+          <p id="feedback-verdict"></p>
+          <div id="feedback-explanation"></div>
+          <button id="next-btn" type="button">Next Scenario →</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- Screen 3: Results screen -->
+    <section id="results-screen" hidden>
+      <header>
+        <h2>Game Over!</h2>
+      </header>
+      <div class="ghost-decoration" aria-hidden="true">👻</div>
+      <div class="results-summary">
+        <p>You scored <strong><span id="final-score">0</span></strong> out of <strong><span id="final-total">12</span></strong></p>
+        <p class="high-score-result">Best Score: <span id="results-high-score">0</span></p>
+      </div>
+      <button id="play-again-btn" type="button">🎃 Play Again</button>
+    </section>
+
+    <script src="scenarios.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>
