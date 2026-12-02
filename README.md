@@ -1,6 +1,11 @@
 # 🎃 Phish or Treat
 
 *A Halloween-themed phishing awareness game built with plain HTML, CSS, and JavaScript.*
+## 🎮 Play the Game
+
+[Play Phish or Treat Online](https://abarry18.github.io/phish-or-treat/)
+
+No installation required. Just open the link and start playing!
 
 ## About
 
